@@ -6,6 +6,8 @@ FastAPI backend ve Streamlit arayüzü ile çalışan, metin duygu analizi uygul
 
 - Olumlu, olumsuz ve nötr sınıflandırma
 - Kelime ve cümle sayımı
+- Üst menüden Metin Analizi ve Hakkında sayfalarına geçiş
+- Sarı vurgulu tema
 - API_URL ile uzak FastAPI kullanımı
 - API bulunmadığında otomatik lokal analiz
 - İsteğe bağlı Hugging Face Transformers modeli desteği
